@@ -74,12 +74,11 @@ The system uses 21 numerical attributes to represent each vegetable. A logarithm
 Cosine similarity measures how closely two vegetable feature vectors align:
 
 $$
-\operatorname{similarity}(A,B)=\frac{A\cdot B}{\lVert A\rVert\lVert B\rVert}
+\text{Similarity}(A,B)=\frac{A \cdot B}{\|A\|\|B\|}
 $$
 
-Here, $A$ and $B$ represent two vegetable feature vectors. A higher similarity score indicates a more similar nutritional profile in the transformed feature space.
-
-The recommender creates a 94 × 94 item-to-item similarity matrix, excludes the selected item, and sorts the remaining candidates in descending order of similarity. By default, other preparation forms of the selected vegetable are also excluded.
+Here, $A$ and $B$ represent two vegetable feature vectors.
+A higher similarity score indicates a more similar nutritional profile in the transformed feature space.
 
 ## Example Recommendations
 
