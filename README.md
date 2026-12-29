@@ -191,7 +191,3 @@ recommend_vegetables("Broccoli, raw", top_n=5)
 The project demonstrates the implementation of a content-based recommendation engine using data preprocessing, feature scaling and cosine similarity. It provides a practical example of how numerical item characteristics can be used to generate and evaluate recommendations without user interaction data.
 
 This project is intended for educational purposes. Recommendations reflect similarity within the provided dataset and are not personalized dietary advice.
-
-## Data Attribution
-
-Dataset: `vegetables.csv` (supplied for the project). The original source and redistribution licence have not been verified; confirm these details and add the appropriate attribution before publishing the dataset in a public repository.
